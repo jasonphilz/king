@@ -11,6 +11,6 @@ addtwonumbers()
 def productoftwonumbers():
     num1=int(input("Enter the first number"))
     num2=int(input("Enter the second number"))
-    print(f"THe product of {num1} and {num2} is {num1*num2}")
+    print(f"The product of {num1} and {num2} is {num1*num2}")
     #Calling a function
 productoftwonumbers()

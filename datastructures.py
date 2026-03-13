@@ -37,4 +37,7 @@ print(cars)
 # mutable
 staff={"name":"Erick","Age":30,"Salary":"Ksh.250,000/="}
 print(f"Employee name is {staff['name']}")
-print(f"Employee name is {staff['Age']}")
+print(f"Employee age is {staff['Age']}")
+print(f"Employee's salary is {staff['Salary']}")
+
+
